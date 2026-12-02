@@ -70,7 +70,7 @@ O robô não conhece a interface: recebe a configuração, avisa o andamento por
 ## Como executar
 
 ```bash
-git clone https://github.com/johnatantech/WEBFLOW-AUTOMATION.git
+git clone https://github.com/johnatan-flores/WEBFLOW-AUTOMATION.git
 cd WEBFLOW-AUTOMATION
 python -m venv venv
 ```
@@ -144,4 +144,4 @@ WEBFLOW-AUTOMATION/
 
 ## Autor
 
-**Johnatan Flores** · [GitHub](https://github.com/johnatantech) · [LinkedIn](https://www.linkedin.com/in/johnatan-flores-67595a221/)
+**Johnatan Flores** · [GitHub](https://github.com/johnatan-flores) · [LinkedIn](https://www.linkedin.com/in/johnatan-flores-67595a221/)
